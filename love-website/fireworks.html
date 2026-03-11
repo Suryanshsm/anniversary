@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Forever Us ❤️</title>
+
+<style>
+
+body{
+margin:0;
+background:black;
+overflow:hidden;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+/* FIREWORK PARTICLE */
+
+.particle{
+
+position:absolute;
+width:4px;
+height:4px;
+border-radius:50%;
+background:white;
+
+}
+
+/* TEXT */
+
+.message{
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:45px;
+opacity:0;
+text-shadow:0 0 20px white;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<canvas id="canvas"></canvas>
+
+<div id="msg1" class="message">
+How Beautiful You Are My Love ❤️
+</div>
+
+<div id="msg2" class="message">
+Love You Soo Much Bobo ❤️
+</div>
+
+<script>
+
+let canvas=document.getElementById("canvas");
+let ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let fireworks=[];
+
+class Firework{
+
+constructor(){
+
+this.x=Math.random()*canvas.width;
+this.y=canvas.height;
+this.targetY=Math.random()*canvas.height/2;
+
+this.particles=[];
+this.exploded=false;
+
+}
+
+update(){
+
+if(!this.exploded){
+
+this.y-=5;
+
+if(this.y<=this.targetY){
+
+this.exploded=true;
+
+for(let i=0;i<50;i++){
+
+this.particles.push({
+
+x:this.x,
+y:this.y,
+vx:(Math.random()-0.5)*6,
+vy:(Math.random()-0.5)*6,
+life:100,
+heart: Math.random()<0.3 // 30% chance to be a heart
+
+});
+
+}
+
+}
+
+}
+
+else{
+
+this.particles.forEach(p=>{
+
+p.x+=p.vx;
+p.y+=p.vy;
+p.life--;
+
+});
+
+}
+
+}
+
+draw(){
+
+if(!this.exploded){
+
+ctx.fillStyle="white";
+ctx.fillRect(this.x,this.y,2,2);
+
+}
+
+this.particles.forEach(p=>{
+
+if(p.heart){
+
+ctx.font="14px Arial";
+ctx.fillText("❤️",p.x,p.y);
+
+}else{
+
+ctx.fillStyle="white";
+ctx.fillRect(p.x,p.y,2,2);
+
+}
+
+});
+
+}
+
+}
+
+function animate(){
+
+ctx.fillStyle="rgba(0,0,0,0.2)";
+ctx.fillRect(0,0,canvas.width,canvas.height);
+
+if(Math.random()<0.05){
+
+fireworks.push(new Firework());
+
+}
+
+fireworks.forEach(f=>{
+
+f.update();
+f.draw();
+
+});
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+
+/* TEXT SEQUENCE */
+
+setTimeout(()=>{
+
+document.getElementById("msg1").style.opacity=1;
+
+},4000);
+
+setTimeout(()=>{
+
+document.getElementById("msg1").style.opacity=0;
+
+},8000);
+
+setTimeout(()=>{
+
+document.getElementById("msg2").style.opacity=1;
+
+},10000);
+
+setTimeout(()=>{
+
+document.getElementById("msg2").style.opacity=0;
+
+},15000);
+
+</script>
+
+</body>
+
+</html>

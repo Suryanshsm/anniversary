@@ -1,0 +1,676 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+/* Lock Screen */
+
+.lock-screen{
+text-align:center;
+background:rgba(0,0,0,0.4);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+animation:fade 2s;
+}
+
+.lock-screen h1{
+font-size:60px;
+animation:bounce 2s infinite;
+}
+
+.lock-screen h2{
+color:#ff4d8d;
+margin:10px 0;
+}
+
+input{
+padding:12px;
+border:none;
+border-radius:8px;
+margin-top:10px;
+width:200px;
+}
+
+button{
+padding:12px 20px;
+border:none;
+background:#ff4d8d;
+color:white;
+border-radius:8px;
+margin-top:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff2e7a;
+}
+
+/* Hearts */
+
+.hearts{
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+}
+
+.hearts::before{
+content:"❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️";
+font-size:30px;
+position:absolute;
+top:-10%;
+animation:hearts 10s linear infinite;
+}
+
+@keyframes hearts{
+0%{transform:translateY(0);}
+100%{transform:translateY(120vh);}
+}
+
+/* Animations */
+
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+#error{
+color:#ff6b6b;
+margin-top:10px;
+}
+/* Welcome Page */
+
+.welcome-body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0b0b0f;
+overflow:hidden;
+color:white;
+text-align:center;
+}
+
+.welcome-container h1{
+font-size:40px;
+margin-bottom:30px;
+color:#ff4d8d;
+}
+
+.welcome-container button{
+padding:15px 30px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#ff4d8d;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.welcome-container button:hover{
+background:#ff2e7a;
+}
+
+/* Stars background */
+
+.stars{
+position:absolute;
+width:100%;
+height:100%;
+background:url('https://www.transparenttextures.com/patterns/stardust.png');
+animation:starsMove 50s linear infinite;
+}
+
+@keyframes starsMove{
+
+from{
+background-position:0 0;
+}
+
+to{
+background-position:10000px 5000px;
+}
+
+}
+/* Counter Page */
+
+.counter-body{
+
+background:#0b0b0f;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+
+}
+
+.counter-container h1{
+
+color:#ff4d8d;
+font-size:40px;
+margin-bottom:40px;
+
+}
+
+.time-box{
+
+display:flex;
+gap:40px;
+justify-content:center;
+
+}
+
+.time-box div{
+
+background:#111;
+padding:30px;
+border-radius:15px;
+width:120px;
+box-shadow:0 0 20px #ff4d8d;
+
+}
+
+.time-box h2{
+
+font-size:40px;
+
+}
+
+.message{
+
+margin-top:40px;
+font-size:18px;
+
+}
+
+.counter-container button{
+
+margin-top:30px;
+padding:15px 25px;
+border:none;
+border-radius:10px;
+background:#ff4d8d;
+color:white;
+font-size:16px;
+cursor:pointer;
+
+}
+.start-btn{
+padding:15px 30px;
+font-size:18px;
+background:#ff4d8d;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.start-btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #ff4d8d;
+}
+.start-btn{
+display:inline-block;
+padding:15px 30px;
+font-size:18px;
+background:#ff4d8d;
+color:white;
+text-decoration:none;
+border-radius:10px;
+transition:0.3s;
+}
+
+.start-btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #ff4d8d;
+}
+/* Welcome page background */
+
+.welcome-body{
+
+background:linear-gradient(135deg,#ff4d8d,#6a5cff);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:sans-serif;
+color:white;
+
+}
+
+
+/* Center box */
+
+.welcome-box{
+
+text-align:center;
+
+}
+
+
+/* Text animation */
+
+.fade-text{
+
+font-size:40px;
+opacity:0;
+animation:fadeIn 2s forwards;
+
+}
+
+.fade-text2{
+
+font-size:20px;
+margin-top:10px;
+opacity:0;
+animation:fadeIn 3s forwards;
+
+}
+
+
+/* Button */
+
+.start-btn{
+
+margin-top:40px;
+padding:15px 30px;
+font-size:18px;
+background:white;
+color:#ff4d8d;
+border:none;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+animation:pop 2s ease;
+
+}
+
+.start-btn:hover{
+
+transform:scale(1.1);
+
+}
+
+
+/* Animations */
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes pop{
+
+0%{
+transform:scale(0);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+/* Counter Page */
+
+.counter-body{
+
+background:#0b0b0f;
+color:white;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:sans-serif;
+
+}
+
+.counter-box{
+
+text-align:center;
+
+}
+
+.counter-box h1{
+
+font-size:40px;
+color:#ff4d8d;
+margin-bottom:40px;
+
+}
+
+.time-container{
+
+display:flex;
+gap:40px;
+justify-content:center;
+
+}
+
+.time{
+
+background:#111;
+padding:30px;
+border-radius:15px;
+width:120px;
+box-shadow:0 0 20px #ff4d8d;
+animation:float 3s infinite ease-in-out;
+
+}
+
+.time h2{
+
+font-size:40px;
+
+}
+
+.love-text{
+
+margin-top:40px;
+font-size:18px;
+
+}
+
+.next-btn{
+
+margin-top:30px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:#ff4d8d;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.next-btn:hover{
+
+transform:scale(1.1);
+
+}
+
+
+/* Floating animation */
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+/* Gallery Page */
+
+.gallery-body{
+
+background:#0b0b0f;
+color:white;
+font-family:sans-serif;
+text-align:center;
+padding:40px;
+
+}
+
+.gallery-title{
+
+font-size:40px;
+color:#ff4d8d;
+margin-bottom:40px;
+
+}
+
+.gallery-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+
+}
+
+.gallery-grid img{
+
+width:100%;
+border-radius:15px;
+transition:0.4s;
+box-shadow:0 0 15px #ff4d8d;
+
+}
+
+.gallery-grid img:hover{
+
+transform:scale(1.1);
+box-shadow:0 0 30px #ff4d8d;
+
+}
+/* Gallery Background */
+
+.gallery-body{
+
+background:linear-gradient(135deg,#ff4d8d,#6a5cff);
+min-height:100vh;
+padding:40px;
+font-family:sans-serif;
+text-align:center;
+color:white;
+
+}
+
+/* Title */
+
+.gallery-title{
+
+font-size:35px;
+margin-bottom:40px;
+
+}
+
+/* Gallery grid responsive */
+
+.gallery-container{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+
+}
+
+/* Photos */
+
+.gallery-container img{
+
+width:100%;
+border-radius:20px;
+transition:0.4s;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+animation:float 4s infinite ease-in-out;
+
+}
+
+/* Hover effect */
+
+.gallery-container img:hover{
+
+transform:scale(1.15);
+box-shadow:0 15px 40px rgba(0,0,0,0.6);
+
+}
+
+/* Floating animation */
+
+@keyframes float{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+/* GAME PAGE */
+
+.gameBody{
+background:linear-gradient(135deg,#ff4d8d,#6a5cff);
+height:100vh;
+overflow:hidden;
+text-align:center;
+font-family:sans-serif;
+color:white;
+}
+
+.gameTitle{
+margin-top:20px;
+font-size:28px;
+}
+
+#score{
+font-size:22px;
+margin-top:10px;
+}
+
+#gameArea{
+position:relative;
+width:100%;
+height:80vh;
+overflow:hidden;
+}
+
+/* falling hearts */
+
+.heart{
+position:absolute;
+font-size:30px;
+animation:fall 5s linear forwards;
+cursor:pointer;
+}
+
+/* somya image */
+
+.photo{
+position:absolute;
+width:80px;
+border-radius:15px;
+animation:fall 6s linear forwards;
+cursor:pointer;
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-100px);
+}
+
+100%{
+transform:translateY(90vh);
+}
+
+}
+
+/* popup */
+
+#popup{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:40px;
+display:none;
+color:white;
+}
+.nextGameBtn{
+background:#ff4d8d;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.nextGameBtn:hover{
+transform:scale(1.1);
+background:#ff2e73;
+}.nextGameBtn{
+background:#fa4e8d;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.nextGameBtn:hover{
+transform:scale(1.1);
+background:#ff2e73;
+}
+.cursor-heart{
+position:fixed;
+font-size:20px;
+pointer-events:none;
+animation:float 1s forwards;
+}
+
+@keyframes float{
+
+0%{
+opacity:1;
+transform:translateY(0);
+}
+
+100%{
+opacity:0;
+transform:translateY(-20px);
+}
+
+}

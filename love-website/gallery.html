@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Memories ❤️</title>
+
+<style>
+
+/* background */
+
+body{
+
+margin:0;
+font-family:sans-serif;
+background:linear-gradient(135deg,#ff4d8d,#6a5cff);
+height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+color:white;
+
+}
+
+/* title */
+
+h1{
+
+margin-bottom:30px;
+font-size:28px;
+
+}
+
+/* slider container */
+
+.slider{
+
+display:flex;
+gap:20px;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+padding:20px;
+width:90%;
+
+}
+
+/* images */
+
+.slider img{
+
+width:260px;
+height:380px;
+object-fit:cover;
+border-radius:20px;
+scroll-snap-align:center;
+transition:0.4s;
+box-shadow:0 10px 40px rgba(0,0,0,0.5);
+
+}
+
+/* hover effect */
+
+.slider img:hover{
+
+transform:scale(1.1);
+box-shadow:0 20px 60px rgba(0,0,0,0.7);
+
+}
+
+/* hide scrollbar */
+
+.slider::-webkit-scrollbar{
+
+display:none;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="piano" src="music.mp3" loop></audio>
+
+<h1>Our Cute Memories ❤️</h1>
+
+<div class="slider">
+
+<img src="images/bobo1.jpg">
+<img src="images/bobo2.jpg">
+<img src="images/bobo3.jpg">
+<img src="images/bobo4.jpg">
+<img src="images/bobo5.jpg">
+<img src="images/bobo6.jpg">
+<img src="images/bobo7.jpg">
+<img src="images/bobo8.jpg">
+<img src="images/bobo9.jpg">
+<img src="images/bobo10.jpg">
+
+<img src="images/bobo11.jpg">
+<img src="images/bobo12.jpg">
+<img src="images/bobo13.jpg">
+<img src="images/bobo14.jpg">
+<img src="images/bobo15.jpg">
+<img src="images/bobo16.jpg">
+<img src="images/bobo17.jpg">
+<img src="images/bobo18.jpg">
+<img src="images/bobo19.jpg">
+<img src="images/bobo20.jpg">
+
+<img src="images/bobo21.jpg">
+<img src="images/bobo22.jpg">
+<img src="images/bobo23.jpg">
+<img src="images/bobo24.jpg">
+<img src="images/bobo25.jpg">
+<img src="images/bobo26.jpg">
+<img src="images/bobo27.jpg">
+<img src="images/bobo28.jpg">
+<img src="images/bobo29.jpg">
+<img src="images/bobo30.jpg">
+
+<img src="images/bobo31.jpg">
+<img src="images/bobo32.jpg">
+<img src="images/bobo33.jpg">
+<img src="images/bobo34.jpg">
+<img src="images/bobo35.jpg">
+<img src="images/bobo36.jpg">
+<img src="images/bobo37.jpg">
+<img src="images/bobo38.jpg">
+<img src="images/bobo39.jpg">
+<img src="images/bobo40.jpg">
+
+<div style="text-align:center;margin:40px;">
+<button onclick="startGame()" class="nextGameBtn">
+Play A Little Game For Me ❤️
+</button>
+</div> 
+
+</body>
+
+<script src="script.js"></script>
+
+</html>

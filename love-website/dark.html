@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You Somya ❤️</title>
+
+<style>
+
+body{
+margin:0;
+background:black;
+overflow:hidden;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+/* STARS */
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+opacity:0.8;
+animation:moveStars 10s linear infinite;
+}
+
+@keyframes moveStars{
+
+0%{
+transform:translateY(-10vh);
+}
+
+100%{
+transform:translateY(110vh);
+}
+
+}
+
+/* CENTER BOX */
+
+.centerBox{
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+text-align:center;
+
+}
+
+/* MAIN TEXT */
+
+.mainText{
+
+font-size:40px;
+animation:glow 2s ease-in-out infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+text-shadow:0 0 10px pink;
+}
+
+to{
+text-shadow:0 0 30px red;
+}
+
+}
+
+/* SUB TEXT */
+
+.subText{
+
+margin-top:20px;
+font-size:18px;
+opacity:0;
+animation:fadeIn 4s forwards;
+
+}
+
+@keyframes fadeIn{
+
+to{
+opacity:1;
+}
+
+}
+
+/* BUTTON */
+
+button{
+
+margin-top:40px;
+padding:15px 25px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#ff4d8d;
+color:white;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="centerBox">
+
+<div class="mainText">
+
+How Beautiful You Are My Love ❤️
+
+</div>
+
+<div class="subText">
+
+Sometimes I wonder...<br>
+how someone so beautiful<br>
+chose someone like me.
+
+</div>
+
+<button onclick="nextPage()">
+
+Unlock My Hearts ❤️
+
+</button>
+
+</div>
+
+<script>
+
+/* STAR BACKGROUND */
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.style.left=Math.random()*100+"%";
+star.style.top=Math.random()*100+"%";
+
+document.body.appendChild(star);
+
+}
+
+/* NEXT PAGE */
+
+function nextPage(){
+
+window.location.href="hearts.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

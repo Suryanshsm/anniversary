@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You Somya ❤️</title>
+
+<style>
+
+body{
+margin:0;
+overflow:hidden;
+font-family:Arial;
+color:white;
+}
+
+/* PHOTO BACKGROUND */
+
+.bg{
+
+position:fixed;
+width:100%;
+height:100%;
+background:url("images/bobo42.jpg");
+background-size:cover;
+background-position:center;
+animation:zoom 20s infinite alternate;
+
+}
+
+@keyframes zoom{
+
+0%{
+transform:scale(1);
+}
+
+100%{
+transform:scale(1.1);
+}
+
+}
+
+/* STARS */
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:starMove 12s linear infinite;
+}
+
+@keyframes starMove{
+
+0%{
+transform:translateY(-10vh);
+}
+
+100%{
+transform:translateY(110vh);
+}
+
+}
+
+/* LETTER BOX */
+
+.letter{
+
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+
+width:90%;
+max-width:700px;
+
+padding:40px;
+
+text-align:center;
+
+font-size:22px;
+line-height:1.8;
+
+color:white;
+
+max-height:75vh;
+overflow-y:auto;
+
+background:rgba(0,0,0,0.15);  /* almost transparent */
+
+border-radius:20px;
+
+text-shadow:0 0 10px rgba(255,255,255,0.7);
+
+}
+
+/* BUTTON */
+
+button{
+
+margin-top:40px;
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:#ff4d8d;
+color:white;
+cursor:pointer;
+
+}
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="letter">
+
+<div class="love-letter">
+
+Dear Somya ❤️ <br><br>
+
+My Love,
+
+Today is a very special day for me because it reminds me of the most beautiful moment of my life —
+
+16 March 2025, the day you accepted my proposal. I still remember that moment so clearly, as if it happened just yesterday.
+
+You were wearing **pink on the top and black on the bottom**, and I swear, I had never seen anyone look so beautiful before. In that moment, time felt like it stopped, and my heart knew that you were someone truly special.
+
+When you said yes, it didn’t just make me happy for a moment — it changed my life. From that day, everything started feeling brighter and more meaningful. Knowing that you chose me is something I will always be grateful for. Out of all the people in the world, you believed in me, and that means more to me than words can ever explain.
+
+What I admire the most about you is your support. You have always stood by me and supported me in everything I do. Whenever I feel tired, confused, or unsure about something, your words give me strength again. Your encouragement pushes me to keep working, keep improving, and keep believing in myself. You might not even realize it sometimes, but your support makes a huge difference in my life.
+
+You are not just beautiful from the outside — your heart, your kindness, and your understanding make you even more beautiful. The way you care, the way you listen, and the way you stand beside me makes me feel lucky every single day.
+
+Being with you has taught me so many things about love, patience, and trust. Love is not just about the happy moments; it is also about supporting each other, growing together, and standing together in every situation. With you, I feel like I have a true partner who walks beside me, not behind or ahead, but with me.
+
+On this anniversary, I just want to say thank you. Thank you for accepting my proposal that day. Thank you for trusting me. Thank you for supporting me in my journey. And thank you for being the wonderful person that you are.
+
+I promise that I will always respect you, care for you, and stand by your side just like you stand by mine. No matter where life takes us, I hope we keep growing together, supporting each other, and creating beautiful memories like the one that started on 16 March 2025.
+
+You are truly special to me, and I feel lucky to have you in my life.
+
+Happy Anniversary, my love.
+
+Forever yours.
+<br><br>
+
+I Love You Bobo ❤️
+
+</div>
+
+<br>
+
+<button onclick="nextPage()">Continue ❤️</button>
+
+</div>
+
+<script>
+
+/* CREATE STARS */
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+
+star.className="star";
+
+star.style.left=Math.random()*100+"%";
+star.style.top=Math.random()*100+"%";
+
+document.body.appendChild(star);
+
+}
+
+/* NEXT PAGE */
+
+function nextPage(){
+
+window.location.href="stars.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
